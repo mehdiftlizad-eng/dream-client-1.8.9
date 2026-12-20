@@ -1,0 +1,16 @@
+[
+  {
+    "modid": "dreamclient",
+    "name": "Dream Advanced Client",
+    "description": "Ported Dream Advanced Client for Minecraft 1.8.9 Forge (Android gl4es compatible)",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "",
+    "updateUrl": "",
+    "authorList": ["DreamTeam", "Ported by AI"],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
